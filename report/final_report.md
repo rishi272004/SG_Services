@@ -260,7 +260,7 @@ Notes:
 | Two-model comparison with same evaluation strategy | Completed | `evaluation/run_evaluation.py` + Section 4 |
 | Comparative analysis with recommendation | Completed | `report/analysis_report.md` + Section 4 |
 | README with setup and run instructions | Completed | `README.md` |
-| GitHub repository link | Pending (submission step) | To be added at submission time |
+| GitHub repository link | Completed | https://github.com/rishi272004/SG_Services |
 | Final PDF/Google Doc submission | Pending (submission step) | Export this report |
 
 ---
