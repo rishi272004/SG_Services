@@ -1,0 +1,11 @@
+scenario_id,intent,model_a_fact_recall,model_a_tone,model_a_grammar,model_a_composite,model_b_fact_recall,model_b_tone,model_b_grammar,model_b_composite
+1,Follow up after a job interview,0.667,0.9,0.991,0.853,1.0,0.9,0.995,0.965
+2,Request a meeting with a potential client,0.667,0.9,1.0,0.856,0.667,0.9,1.0,0.856
+3,Apologize for a missed deadline,0.667,0.9,1.0,0.856,0.667,0.9,1.0,0.856
+4,Request salary negotiation discussion,1.0,0.9,0.992,0.964,0.667,0.9,0.99,0.852
+5,Send a project status update to stakeholders,1.0,0.9,1.0,0.967,1.0,0.9,1.0,0.967
+6,Introduce a new team member to the client,1.0,0.9,1.0,0.967,1.0,0.9,1.0,0.967
+7,Decline a vendor proposal politely,1.0,1.0,1.0,1.0,1.0,0.9,1.0,0.967
+8,Request technical documentation from a vendor,0.333,0.9,1.0,0.744,0.333,0.9,1.0,0.744
+9,Thank a client after a successful product launch,0.333,0.9,0.995,0.743,0.333,0.9,1.0,0.744
+10,Escalate an unresolved support ticket,0.667,0.9,0.996,0.854,0.667,0.9,1.0,0.856

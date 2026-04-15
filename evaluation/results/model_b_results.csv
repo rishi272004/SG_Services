@@ -1,0 +1,11 @@
+scenario_id,intent,tone,fact_recall_score,tone_alignment_score,grammar_fluency_score,composite_score
+1,Follow up after a job interview,Professional and enthusiastic,1.0,0.9,0.995,0.965
+2,Request a meeting with a potential client,Formal and persuasive,0.667,0.9,1.0,0.856
+3,Apologize for a missed deadline,Apologetic and professional,0.667,0.9,1.0,0.856
+4,Request salary negotiation discussion,Confident but respectful,0.667,0.9,0.99,0.852
+5,Send a project status update to stakeholders,Formal and reassuring,1.0,0.9,1.0,0.967
+6,Introduce a new team member to the client,Warm and professional,1.0,0.9,1.0,0.967
+7,Decline a vendor proposal politely,Polite and diplomatic,1.0,0.9,1.0,0.967
+8,Request technical documentation from a vendor,Formal and urgent,0.333,0.9,1.0,0.744
+9,Thank a client after a successful product launch,Warm and celebratory,0.333,0.9,1.0,0.744
+10,Escalate an unresolved support ticket,Firm but professional,0.667,0.9,1.0,0.856
